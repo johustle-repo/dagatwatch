@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "884383104962",
+    "firebase_url": "https://dagetwatch-db-default-rtdb.firebaseio.com",
+    "project_id": "dagetwatch-db",
+    "storage_bucket": "dagetwatch-db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:884383104962:android:3df7d06c3cd0604926a05b",
+        "android_client_info": {
+          "package_name": "com.example.daget_watch_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDk0wlQVzeQ3ZfljobT6olqwCW5oYv0WIo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

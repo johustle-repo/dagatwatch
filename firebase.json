@@ -1,0 +1,9 @@
+//{"flutter":{"platforms":{"android":{"default":{"projectId":"dagetwatch-db","appId":"1:884383104962:android:3df7d06c3cd0604926a05b","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"dagetwatch-db","configurations":{"android":"1:884383104962:android:3df7d06c3cd0604926a05b","web":"1:884383104962:web:90ad44cc3070070426a05b","windows":"1:884383104962:web:7474885631c6756026a05b"}}}}}}
+{
+  "projects": {
+    "default": "dagetwatch-db"
+  },
+  "firestore": {
+    "indexes": "firestore.indexes.json"
+  }
+}
